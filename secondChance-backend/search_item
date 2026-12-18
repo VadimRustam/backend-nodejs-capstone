@@ -1,12 +1,2 @@
 curl "http://localhost:3060/api/secondchance/search?category=Office&name=Curtain"
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<title>Error</title>
-</head>
-<body>
-<pre>Cannot GET /api/secondchance/search</pre>
-</body>
-</html>
-
+[{"_id":"6b254ed7a42150ee9f0d4c4d","id":"396","name":"Curtain","category":"Office","condition":"Older","posted_by":"26872","zipcode":"94504","date_added":1686960000,"age_days":1073,"age_years":2.94,"description":"Elegant, flowy curtains that have graced my living room windows...","image":"/images/curtains1.jpeg","comments":[{"author":"Sophia Campbell","comment":"I've been searching everywhere for something like this! Can't wait to make it mine."},{"author":"Liam Martinez","comment":"Love the unique charm of preloved items. Definitely adding this to my collection."},{"author":"Ava Turner","comment":"I appreciate the eco-friendly aspect of buying preloved. Count me in as well!"}]}]
