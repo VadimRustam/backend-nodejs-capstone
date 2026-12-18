@@ -1,6 +1,7 @@
 /*jshint esversion: 8 */
 require('dotenv').config();
 const express = require('express');
+const path = require('path');
 const cors = require('cors');
 const pinoLogger = require('./logger');
 
@@ -31,6 +32,7 @@ const secondChanceItemsRoutes = require("./routes/secondChanceItemsRoutes");
 //{{insert code here}}
 
 // Search API Task 1: import the searchRoutes and store in a constant called searchRoutes
+const searchRoutes = require("./routes/searchRoutes");
 //{{insert code here}}
 
 
@@ -38,6 +40,7 @@ const pinoHttp = require('pino-http');
 const logger = require('./logger');
 
 app.use(pinoHttp({ logger }));
+app.use(express.static(path.join(__dirname, 'public')));
 
 // Use Routes
 // authRoutes Step 2: add the authRoutes and to the server by using the app.use() method.
@@ -48,6 +51,7 @@ app.use("/api/secondchance/items", secondChanceItemsRoutes);
 //{{insert code here}}
 
 // Search API Task 2: add the searchRoutes to the server by using the app.use() method.
+app.use("/api/secondchance/search", searchRoutes);
 //{{insert code here}}
 
 

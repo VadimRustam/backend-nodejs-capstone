@@ -1,0 +1,12 @@
+curl "http://localhost:3060/api/secondchance/search?category=Office&name=Curtain"
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot GET /api/secondchance/search</pre>
+</body>
+</html>
+
